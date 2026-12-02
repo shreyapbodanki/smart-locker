@@ -1,6 +1,6 @@
 # Personal Smart Locker
 
-ECE 2804 Integrated Design Project at Virginia Tech, Milestones 3 and 4.
+ECE 2804 Integrated Design Project at Virginia Tech
 Shreya Bodanki and Vishnu Ramesh.
 
 A keypad-controlled locker built on a bare ATmega328P (16 MHz) that runs from a 9 V battery through an MCP1702 5 V regulator. It uses no libraries. The servo PWM, EEPROM access and SHA-256 are all written against the registers.
