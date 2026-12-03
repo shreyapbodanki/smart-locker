@@ -1,7 +1,7 @@
 # Personal Smart Locker
 
 ECE 2804 Integrated Design Project at Virginia Tech.
-Shreya Bodanki and Vishnu Ramesh.
+
 
 <p align="center">
   <img src="SL_Physical_Configuration.png" alt="Smart locker on the breadboard with keypad, servo and 9 V battery" width="450">
